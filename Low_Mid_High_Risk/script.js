@@ -8,7 +8,7 @@ const RISKS = [
 const TOTAL_ROUNDS = 3;
 // Real players and their positions. Each game picks from this list at random.
 const PLAYERS = [
- ["Lionel Messi", "Forward"], ["Cristiano Ronaldo", "Forward"], ["Kylian Mbappé", "Forward"],
+  ["Lionel Messi", "Forward"], ["Cristiano Ronaldo", "Forward"], ["Kylian Mbappé", "Forward"],
   ["Erling Haaland", "Striker"], ["Harry Kane", "Striker"], ["Robert Lewandowski", "Striker"],
   ["Lautaro Martínez", "Striker"], ["Son Heung-min", "Forward"], ["Antoine Griezmann", "Forward"],
   ["Ousmane Dembélé", "Forward"], ["Mohamed Salah", "Winger"], ["Vinícius Júnior", "Winger"],
@@ -36,7 +36,36 @@ const PLAYERS = [
   ["Dani Carvajal", "Defender"], ["Kyle Walker", "Defender"], ["John Stones", "Defender"],
   ["Ronald Araújo", "Defender"], ["Jules Koundé", "Defender"], ["Pau Cubarsí", "Defender"],
   ["Sergio Ramos", "Defender"],   ["Gianluigi Donnarumma", "Goalkeeper"], ["Manuel Neuer", "Goalkeeper"], ["Marc-André ter Stegen", "Goalkeeper"],
-  ["Emiliano Martínez", "Goalkeeper"], ["Jan Oblak", "Goalkeeper"], ["Mike Maignan", "Goalkeeper"]
+  ["Emiliano Martínez", "Goalkeeper"], ["Jan Oblak", "Goalkeeper"], ["Mike Maignan", "Goalkeeper"],  ["Ivan Toney", "Striker"], ["Jonathan David", "Striker"], ["Benjamin Šeško", "Striker"],
+  ["Alexander Sørloth", "Striker"], ["Artem Dovbyk", "Striker"], ["Serhou Guirassy", "Striker"],
+  ["Mateo Retegui", "Striker"], ["Santiago Giménez", "Striker"], ["Evan Ferguson", "Striker"],
+  ["Jørgen Strand Larsen", "Striker"], ["Dominic Solanke", "Striker"], ["Jean-Philippe Mateta", "Striker"],
+  ["Ante Budimir", "Striker"], ["Hugo Ekitiké", "Striker"], ["Mehdi Taremi", "Striker"],
+  ["Christopher Nkunku", "Forward"], ["Lois Openda", "Forward"], ["Joshua Zirkzee", "Forward"],
+  ["Moise Kean", "Forward"], ["Álvaro Morata", "Forward"], ["Pierre-Emerick Aubameyang", "Forward"],
+  ["Romelu Lukaku", "Forward"], ["Gonçalo Ramos", "Forward"], ["Memphis Depay", "Forward"],
+  ["Timo Werner", "Forward"], ["Olivier Giroud", "Forward"], ["Roberto Firmino", "Forward"],  ["Riyad Mahrez", "Winger"], ["Jack Grealish", "Winger"], ["Jarrod Bowen", "Winger"],
+  ["Anthony Gordon", "Winger"], ["Bryan Mbeumo", "Winger"], ["Antony", "Winger"],
+  ["Ademola Lookman", "Winger"], ["Mohammed Kudus", "Winger"], ["Raheem Sterling", "Winger"],
+  ["Jadon Sancho", "Winger"], ["Serge Gnabry", "Winger"], ["Dejan Kulusevski", "Winger"],
+  ["Leandro Trossard", "Winger"], ["Eberechi Eze", "Winger"], ["Iñaki Williams", "Winger"],
+  ["Savinho", "Winger"], ["Pedro Neto", "Winger"], ["Martín Zubimendi", "Midfielder"], ["Vitinha", "Midfielder"], ["João Neves", "Midfielder"],
+  ["Warren Zaïre-Emery", "Midfielder"], ["Manuel Locatelli", "Midfielder"], ["Hakan Çalhanoğlu", "Midfielder"],
+  ["Adrien Rabiot", "Midfielder"], ["Youri Tielemans", "Midfielder"], ["Moisés Caicedo", "Midfielder"],
+  ["Kobbie Mainoo", "Midfielder"], ["James Maddison", "Midfielder"], ["Mason Mount", "Midfielder"],
+  ["Ryan Gravenberch", "Midfielder"], ["Xavi Simons", "Midfielder"], ["Dominik Szoboszlai", "Midfielder"],
+  ["Granit Xhaka", "Midfielder"], ["Rodrigo De Paul", "Midfielder"], ["Thomas Partey", "Midfielder"],
+  ["Mateo Kovačić", "Midfielder"], ["Christian Eriksen", "Midfielder"], ["Teun Koopmeiners", "Midfielder"],
+  ["Bruno Guimarães", "Midfielder"], ["Lucas Paquetá", "Midfielder"], ["Leon Goretzka", "Midfielder"],  ["Ben White", "Defender"], ["Lisandro Martínez", "Defender"], ["Cristian Romero", "Defender"],
+  ["Micky van de Ven", "Defender"], ["Pedro Porro", "Defender"], ["Andrew Robertson", "Defender"],
+  ["Ben Chilwell", "Defender"], ["Luke Shaw", "Defender"], ["Alessandro Bastoni", "Defender"],
+  ["Federico Dimarco", "Defender"], ["Matthijs de Ligt", "Defender"], ["Nathan Aké", "Defender"],
+  ["Dayot Upamecano", "Defender"], ["Jonathan Tah", "Defender"], ["Kim Min-jae", "Defender"],
+  ["Milan Škriniar", "Defender"], ["Éder Militão", "Defender"], ["Thiago Silva", "Defender"],
+  ["Nuno Mendes", "Defender"], ["Lucas Hernández", "Defender"], ["Jurriën Timber", "Defender"],
+  ["Kieran Trippier", "Defender"], ["Leny Yoro", "Defender"], ["Jeremie Frimpong", "Defender"],["David Raya", "Goalkeeper"], ["Ederson", "Goalkeeper"], ["Jordan Pickford", "Goalkeeper"],
+  ["Gregor Kobel", "Goalkeeper"], ["Yann Sommer", "Goalkeeper"], ["Unai Simón", "Goalkeeper"],
+  ["Yassine Bounou", "Goalkeeper"], ["Wojciech Szczęsny", "Goalkeeper"]
 ];
 
 // ---------- GAME STATE ----------
