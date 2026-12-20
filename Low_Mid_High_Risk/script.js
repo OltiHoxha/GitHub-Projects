@@ -8,7 +8,7 @@ const RISKS = [
 const TOTAL_ROUNDS = 3;
 // Real players and their positions. Each game picks from this list at random.
 const PLAYERS = [
-  ["Lionel Messi", "Forward"], ["Cristiano Ronaldo", "Forward"], ["Kylian Mbappé", "Forward"],
+ ["Lionel Messi", "Forward"], ["Cristiano Ronaldo", "Forward"], ["Kylian Mbappé", "Forward"],
   ["Erling Haaland", "Striker"], ["Harry Kane", "Striker"], ["Robert Lewandowski", "Striker"],
   ["Lautaro Martínez", "Striker"], ["Son Heung-min", "Forward"], ["Antoine Griezmann", "Forward"],
   ["Ousmane Dembélé", "Forward"], ["Mohamed Salah", "Winger"], ["Vinícius Júnior", "Winger"],
@@ -16,7 +16,27 @@ const PLAYERS = [
   ["Kevin De Bruyne", "Midfielder"], ["Jude Bellingham", "Midfielder"], ["Luka Modrić", "Midfielder"],
   ["Rodri", "Midfielder"], ["Phil Foden", "Midfielder"], ["Pedri", "Midfielder"],
   ["Virgil van Dijk", "Defender"], ["Rúben Dias", "Defender"], ["Achraf Hakimi", "Defender"],
-  ["Thibaut Courtois", "Goalkeeper"], ["Alisson Becker", "Goalkeeper"],
+  ["Thibaut Courtois", "Goalkeeper"], ["Alisson Becker", "Goalkeeper"], ["Victor Osimhen", "Striker"], ["Alexander Isak", "Striker"], ["Darwin Núñez", "Striker"],
+  ["Julián Álvarez", "Striker"], ["Rasmus Højlund", "Striker"], ["Marcus Thuram", "Striker"],
+  ["Dušan Vlahović", "Striker"], ["Ollie Watkins", "Striker"], ["Viktor Gyökeres", "Striker"],
+  ["Karim Benzema", "Striker"], ["Luis Suárez", "Striker"],  ["Neymar", "Forward"], ["Paulo Dybala", "Forward"], ["Cody Gakpo", "Forward"],
+  ["Kai Havertz", "Forward"], ["João Félix", "Forward"], ["Randal Kolo Muani", "Forward"], ["Rafael Leão", "Winger"], ["Khvicha Kvaratskhelia", "Winger"], ["Leroy Sané", "Winger"],
+  ["Kingsley Coman", "Winger"], ["Jérémy Doku", "Winger"], ["Rodrygo", "Winger"],
+  ["Marcus Rashford", "Winger"], ["Gabriel Martinelli", "Winger"], ["Luis Díaz", "Winger"],
+  ["Michael Olise", "Winger"], ["Nico Williams", "Winger"], ["Alejandro Garnacho", "Winger"],
+  ["Federico Chiesa", "Winger"], ["Ángel Di María", "Winger"],   ["Jamal Musiala", "Midfielder"], ["Florian Wirtz", "Midfielder"], ["Bernardo Silva", "Midfielder"],
+  ["Martin Ødegaard", "Midfielder"], ["Declan Rice", "Midfielder"], ["Federico Valverde", "Midfielder"],
+  ["Toni Kroos", "Midfielder"], ["Casemiro", "Midfielder"], ["Bruno Fernandes", "Midfielder"],
+  ["Enzo Fernández", "Midfielder"], ["Alexis Mac Allister", "Midfielder"], ["Frenkie de Jong", "Midfielder"],
+  ["Gavi", "Midfielder"], ["Nicolò Barella", "Midfielder"], ["Sandro Tonali", "Midfielder"],
+  ["Joshua Kimmich", "Midfielder"], ["İlkay Gündoğan", "Midfielder"], ["N'Golo Kanté", "Midfielder"],
+  ["Eduardo Camavinga", "Midfielder"], ["Aurélien Tchouaméni", "Midfielder"], ["Cole Palmer", "Midfielder"], ["Trent Alexander-Arnold", "Defender"], ["Alphonso Davies", "Defender"], ["Theo Hernández", "Defender"],
+  ["Marquinhos", "Defender"], ["William Saliba", "Defender"], ["Gabriel Magalhães", "Defender"],
+  ["Antonio Rüdiger", "Defender"], ["Joško Gvardiol", "Defender"], ["Reece James", "Defender"],
+  ["Dani Carvajal", "Defender"], ["Kyle Walker", "Defender"], ["John Stones", "Defender"],
+  ["Ronald Araújo", "Defender"], ["Jules Koundé", "Defender"], ["Pau Cubarsí", "Defender"],
+  ["Sergio Ramos", "Defender"],   ["Gianluigi Donnarumma", "Goalkeeper"], ["Manuel Neuer", "Goalkeeper"], ["Marc-André ter Stegen", "Goalkeeper"],
+  ["Emiliano Martínez", "Goalkeeper"], ["Jan Oblak", "Goalkeeper"], ["Mike Maignan", "Goalkeeper"]
 ];
 
 // ---------- GAME STATE ----------
