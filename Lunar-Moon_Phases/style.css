@@ -1,0 +1,66 @@
+body{
+margin:0;
+min-height:100vh;
+display:grid;
+place-items:center;
+text-align:center;
+color:#e9e6dc;
+font-family:Georgia,serif;
+background:radial-gradient(circle at 50% 25%,#1d2a5c,#04050d 70%);
+}
+
+/* The moon: a glowing light disc; overflow hidden clips the shadow inside it */
+#moon{
+width:min(70vw,280px);
+aspect-ratio:1;
+border-radius:50%;
+background:#f3efdc;
+position:relative;
+overflow:hidden;
+margin:0 auto 2rem;
+box-shadow:0 0 90px #f3efdc55;
+}
+
+/* The shadow: a dark disc on top of the moon, slid sideways by JavaScript to make phases */
+#shade{
+position:absolute;
+inset:0;
+border-radius:50%;
+background:#070914;
+transition:transform .15s;
+}
+
+h1{
+font-size:clamp(3rem,10vw,6rem);
+font-weight:400;
+letter-spacing:.2em;
+margin:0;
+}
+
+#name{
+font-style:italic;
+font-size:1.6rem;
+margin:.5rem 0 1.5rem;
+min-height:2rem;
+}
+
+input{
+width:min(80vw,320px);
+accent-color:#f3efdc;
+}
+
+button{display:block;
+margin:1.5rem auto 0;
+padding:.6rem 1.4rem;
+border:1px solid #f3efdc;
+border-radius:99px;
+background:none;
+color:inherit;
+font:inherit;
+cursor:pointer;
+}
+
+button:hover{
+background:#f3efdc;
+color:#070914;
+}

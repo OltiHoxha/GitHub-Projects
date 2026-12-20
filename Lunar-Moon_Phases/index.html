@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<!-- Tells the browser this is a modern HTML5 page -->
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <!-- Makes the page scale correctly on phones -->
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lunar</title>
+</head>
+<body>
+  <main>
+    <h1>Lunar</h1>
+    <!-- Moon container with its moving shadow inside -->
+    <div id="moon"><div id="shade"></div></div>
+    <!-- Text that shows the phase name (filled by JavaScript) -->
+    <div id="name"></div>
+    <!-- Slider: 0 = new moon, 50 = full moon, 100 = new moon again -->
+    <input id="slider" type="range" min="0" max="100" value="50" aria-label="Moon phase">
+    <!-- Button that jumps to tonight's real moon -->
+    <button id="today">Show tonight's moon</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
