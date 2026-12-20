@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pick Your Player</title>
+  <!-- Link to the styles file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Pick Your Player</h1>
+
+    <!-- SCREEN 1: shown before the game starts -->
+    <section id="start-screen">
+      <p>3 rounds. Each round shows 3 players: pick one and take your chance.</p>
+      <p class="rules">Low risk: -1 to +3 &nbsp;|&nbsp; Mid risk: -3 to +5 &nbsp;|&nbsp; High risk: -7 to +10</p>
+      <button id="start-btn" class="main-btn">Start game</button>
+    </section>
+
+    <!-- SCREEN 2: the game itself (hidden until Start is clicked) -->
+    <section id="game-screen" hidden>
+      <div id="round-info"></div>   <!-- "Round 1 of 3" -->
+      <div id="cards"></div>        <!-- the 3 player cards are added here by script.js -->
+      <p id="message"></p>          <!-- result text after you pick -->
+      <button id="next-btn" class="main-btn" hidden>Next round</button>
+    </section>
+
+    <!-- SCREEN 3: final score (hidden until round 3 is finished) -->
+    <section id="end-screen" hidden>
+      <h2>Game over</h2>
+      <p id="final-score"></p>      <!-- total points -->
+      <ul id="history"></ul>        <!-- list of each round's pick and points -->
+      <button id="reset-btn" class="main-btn">Reset game</button>
+    </section>
+  </main>
+
+  <!-- Link to the game logic -->
+  <script src="script.js"></script>
+</body>
+</html>
