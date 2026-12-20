@@ -1,0 +1,42 @@
+[hidden] { display: none !important; }
+
+body {
+  margin: 0; min-height: 100vh; color: #fff; text-align: center;
+  font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  background: radial-gradient(circle at 50% 0%, #1f3a8a, #070d24 70%);
+}
+main { max-width: 860px; margin: auto; padding: 1.2rem 1rem 3rem; }
+h1 { margin: 0 0 1rem; font-size: clamp(2rem, 6vw, 3.4rem); font-style: italic; letter-spacing: -1px; text-shadow: 0 3px 0 #0007; }
+
+/* Scoreboard */
+#hud { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: .8rem;
+  padding: .6rem 1.2rem; background: #0b1533; border: 2px solid #ffffff22; border-radius: 99px; font-size: 1.1rem; }
+#hud strong { font-size: 1.5rem; color: #ffd23f; }
+#dots { display: flex; gap: .5rem; }
+#dots span { width: 28px; height: 28px; line-height: 28px; border-radius: 50%; background: #1b2a55; font-weight: 800; font-size: .9rem; }
+#dots .goal { background: #2ecc71; color: #052; }
+#dots .miss { background: #ff5c5c; color: #400; }
+
+/* Game area */
+#stage { position: relative; border-radius: 16px; overflow: hidden; border: 4px solid #fff; box-shadow: 0 12px 40px #0009; }
+canvas { display: block; width: 100%; height: auto; cursor: pointer; touch-action: manipulation; }
+#overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 1rem; background: rgba(5, 10, 30, .78); }
+#overlay h2 { margin: 0 0 .5rem; font-size: clamp(1.8rem, 6vw, 3rem); color: #ffd23f; }
+#overlay p { max-width: 520px; margin: 0 0 1rem; font-size: 1.1rem; line-height: 1.5; }
+#hint { min-height: 1.5rem; margin: .8rem 0; font-size: 1.15rem; }
+
+/* Buttons */
+.btn { font: inherit; font-weight: 800; font-size: 1.15rem; padding: .7rem 2.2rem; border: 0; border-radius: 99px; cursor: pointer; transition: transform .1s; }
+.btn:hover:not(:disabled) { transform: translateY(-2px); }
+.btn:disabled { opacity: .4; cursor: not-allowed; }
+.play { background: #ffd23f; color: #111; box-shadow: 0 5px 0 #b8940f; }
+.reset { background: transparent; color: #fff; border: 3px solid #fff; padding: calc(.7rem - 3px) calc(2.2rem - 3px); margin-left: .6rem; }
+
+/* History */
+#history { max-width: 380px; margin: 2rem auto 0; background: #0b1533; border-radius: 14px; padding: 1rem 1.4rem; }
+#history h3 { margin: 0 0 .6rem; }
+#games { list-style: none; padding: 0; margin: 0; text-align: left; }
+#games li { padding: .35rem 0; border-bottom: 1px solid #ffffff18; }
+#games strong { color: #ffd23f; }
+#summary { margin: .8rem 0 0; opacity: .85; }

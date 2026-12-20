@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Penalty Shootout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Penalty Shootout</h1>
+
+    <!-- Scoreboard: goals so far, one dot per penalty, current shot number -->
+    <div id="hud">
+      <div>Goals <strong id="goals">0</strong></div>
+      <div id="dots"></div>
+      <div>Shot <strong id="shot">0</strong> / 5</div>
+    </div>
+
+    <!-- The game is drawn on this canvas; the overlay sits on top before and after a game -->
+    <div id="stage">
+      <canvas id="game" width="800" height="500"></canvas>
+      <div id="overlay">
+        <h2 id="ovTitle"></h2>
+        <p id="ovText"></p>
+        <button id="ovPlay" class="btn play">Play</button>
+      </div>
+    </div>
+
+    <p id="hint"></p>
+
+    <div id="controls">
+      <button id="play" class="btn play">Play</button>
+      <button id="reset" class="btn reset">Reset</button>
+    </div>
+
+    <!-- Goals from every finished game -->
+    <section id="history">
+      <h3>Your games</h3>
+      <ol id="games"></ol>
+      <p id="summary"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
