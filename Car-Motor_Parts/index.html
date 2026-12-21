@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Piston &amp; Co. engine parts</title>
+<meta name="claude:search" content="A sample engine parts shop site with an animated four-cylinder engine and a rev slider. Visitors filter parts by car and build an order message.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="top">
+  <header class="wrap"><b>PISTON &amp; CO.</b><a class="btn" href="#order">Your order (<span id="count">0</span>)</a></header>
+  <div class="wrap hero">
+    <div>
+      <h1>Keep your engine turning</h1>
+      <p>Filters, timing kits, ignition and cooling parts, matched to your car.</p>
+      <a class="btn" href="#shop">Find your parts</a>
+    </div>
+    <div>
+      <svg class="engine" id="engine" viewBox="0 0 400 330" role="img" aria-label="Animated four-cylinder engine"></svg>
+      <label>Engine speed <input type="range" id="rev" min="0" max="10" value="3"></label>
+    </div>
+  </div>
+  <div class="stripe"></div>
+</div>
+
+<main class="wrap">
+  <h2 id="shop">Parts for your car</h2>
+  <div class="filters">
+    <select id="car" aria-label="Your car"><option value="">All cars</option><option>VW Golf</option><option>Audi A4</option><option>BMW 3 Series</option><option>Mercedes C-Class</option></select>
+    <span id="cats" class="filters"></span>
+  </div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+
+  <h2>How ordering works</h2>
+  <ol class="steps">
+    <li>Pick your car and add the parts you need.</li>
+    <li>Copy the order message and send it to us.</li>
+    <li>We check the fit against your VIN, then you collect.</li>
+  </ol>
+
+  <section id="order"><h2>Your order</h2><div id="cart"></div></section>
+</main>
+
+<footer><div class="wrap"><h3>Not sure which part it is?</h3><p>Bring the old one to the counter. Address, phone and opening hours go here.</p></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
