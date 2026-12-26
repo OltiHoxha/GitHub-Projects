@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veyra Worldways Travel Agency</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#" aria-label="Veyra Worldways Travel Agency">
+    <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+      <circle cx="32" cy="32" r="31" fill="#176b87"/>
+      <path d="M32 1a31 31 0 0 1 0 62C50 48 50 16 32 1z" fill="#1d2528"/>
+      <path d="M5 45C20 56 42 46 49 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+      <text x="10" y="35" font-family="'Times New Roman',Times,serif" font-weight="900" font-size="19" fill="#fff">VW</text>
+    </svg>
+    <span><b>Veyra Worldways</b><small>Travel Agency</small></span>
+  </a>
+  <nav><a href="#search">Flights</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Global routes · one simple search</p>
+      <h1>The world is a flight away.</h1>
+      <p class="hero-lead">Explore destinations worldwide, with flights connecting countries and cities across every region.</p>
+    </div>
+  </section>
+
+  <form id="search" class="ticket">
+    <fieldset><legend>From</legend>
+      <label>Country<select id="fromCountry"></select></label>
+      <label>City<select id="fromCity"></select></label>
+      <label>Airport<select id="fromAirport"></select></label>
+    </fieldset>
+    <fieldset><legend>To</legend>
+      <label>Country<select id="toCountry"></select></label>
+      <label>City<select id="toCity"></select></label>
+      <label>Airport<select id="toAirport"></select></label>
+    </fieldset>
+    <div class="route-visual" aria-hidden="true">
+      <img class="world-map-image" src="World-map.webp" alt="">
+      <svg class="route-overlay" viewBox="0 0 2048 1365" preserveAspectRatio="none" role="img" aria-label="Route between selected locations">
+        <path id="routeLine" d="" fill="none" stroke="#ffdf38" stroke-width="4" stroke-dasharray="10 8"/>
+        <circle id="routeStart" r="5" fill="#fff" stroke="#000" stroke-width="3"/>
+        <circle id="routeEnd" r="5" fill="#ffdf38" stroke="#000" stroke-width="3"/>
+      </svg>
+      <div id="fromRouteLabel" class="route-label"></div>
+      <div id="toRouteLabel" class="route-label"></div>
+      <div id="routePlane" class="plane-doodle" aria-hidden="true">✈</div>
+    </div>
+    <div class="row">
+      <label>Date<input type="date" id="date" required></label>
+      <label>Passengers<select id="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+      <label>Class<select id="cls"><option value="1">Economy</option><option value="2.4">Business</option></select></label>
+      <button>Search flights</button>
+    </div>
+    <p id="error" role="alert"></p>
+  </form>
+
+  <section id="results" aria-live="polite"></section>
+
+  <section id="seats" hidden>
+    <h2>Choose your seats</h2>
+    <p id="seatHelp"></p>
+    <div class="plane"><div id="seatMap"></div></div>
+    <p class="key">Window and aisle seats are marked in each seat’s tooltip. Extra legroom rows (blue outline) cost €18 more. Black seats are taken.</p>
+    <div class="summary"><div id="total"></div><label>Full name<input id="name" autocomplete="name"></label><button id="book" type="button">Book seats</button></div>
+    <p id="confirm" role="status"></p>
+  </section>
+
+</main>
+<footer>Veyra Worldways Travel Agency. Demo site: prices, flight times and seat availability are examples, and no payment is taken.</footer>
+<script src="script.js"></script>
+</body>
+</html>
